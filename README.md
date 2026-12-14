@@ -1,5 +1,11 @@
 # Detección de jugadas de ajedrez en vídeo
 
+## Ejemplo de salida
+![Vídeo con el panel de jugadas](imagenes/salida_ejemplo.png)
+
+## Tablero rectificado y dividido en 64 casillas
+![Homografía y casillas](imagenes/homografia_casillas.png)
+
 Proyecto de visión por computador: a partir de un vídeo de una partida de ajedrez grabada de frente, el programa encuentra el tablero, lo rectifica, reconoce las piezas con una CNN y escribe las jugadas en notación española (R D T A C) en un vídeo con un panel.
 
 ## Cómo funciona
