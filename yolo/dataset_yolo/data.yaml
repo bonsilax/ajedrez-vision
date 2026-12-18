@@ -1,0 +1,16 @@
+path: c:\Users\ivanbhz\Desktop\portafolio\ajedrez-vision\yolo\dataset_yolo
+train: images/train
+val: images/val
+names:
+  0: peon_blanco
+  1: caballo_blanco
+  2: alfil_blanco
+  3: torre_blanca
+  4: dama_blanca
+  5: rey_blanco
+  6: peon_negro
+  7: caballo_negro
+  8: alfil_negro
+  9: torre_negra
+  10: dama_negra
+  11: rey_negro
